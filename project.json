@@ -1,0 +1,27 @@
+{
+  "project": {
+    "name": "Border Sentry",
+    "tagline": "AI-Powered Autonomous Border Surveillance System",
+    "version": "1.0.0"
+  },
+  "hardware": [
+    "Arduino UNO R4 Minima",
+    "Raspberry Pi Zero",
+    "Arduino Uno (legacy)",
+    "HC-SR04 Ultrasonic Sensor × 2",
+    "SmartElex RLS-06 6-IR Line Sensor Array",
+    "IR Sensor Modules × 3",
+    "Raspberry Pi Camera Module",
+    "USB Microphone",
+    "Breadboard & Jumper Wires",
+    "Power Bank (5V/3A)"
+  ],
+  "ai_components": [
+    "TinyML on UNO R4 (Cortex-M4 FPU) — real-time threat classification",
+    "TensorFlow Lite on Pi Zero — person/vehicle/animal detection via camera",
+    "Kalman Filter — multi-sensor distance fusion & predictive tracking",
+    "Audio Threat Analysis — footsteps / engine / voice classification",
+    "LLM Alert Generator — context-aware threat briefings (offline, no API)",
+    "Adaptive Escalation Protocol — auto-escalates based on threat persistence"
+  ]
+}

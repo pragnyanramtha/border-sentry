@@ -1,0 +1,8 @@
+pip install pyserial
+pip install edge-tts
+pip install flask
+pip install numpy
+# Uncomment for camera:
+# pip install tflite-runtime picamera
+# Uncomment for audio:
+# pip install pyaudio
